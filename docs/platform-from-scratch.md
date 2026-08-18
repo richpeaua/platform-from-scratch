@@ -8,6 +8,15 @@ I wasn't trying to ship an IDP. I wanted to know if the layers still hold when y
 
 Each section is the Python that implements a layer, then the one production tool I'd actually use instead of keeping the Python. The shopping list is already in the PAVED post. This is the afternoon proving the shopping list isn't the architecture.
 
+The code is at [github.com/richpeaua/platform-from-scratch](https://github.com/richpeaua/platform-from-scratch):
+
+```bash
+git clone https://github.com/richpeaua/platform-from-scratch.git
+cd platform-from-scratch
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+```
+
 ## The request
 
 Same contract as the PAVED example. Outcome-shaped, not infra-shaped:
