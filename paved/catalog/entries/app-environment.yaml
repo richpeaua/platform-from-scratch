@@ -1,0 +1,10 @@
+name: app-environment
+title: Application Environment
+description: Self-service production-ready environment for a service.
+owner: team-platform
+lifecycle: production
+tags:
+  - environment
+  - app
+  - self-service
+docs: examples/checkout-env.yaml

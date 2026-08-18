@@ -1,0 +1,1 @@
+"""PAVED platform proof tests."""
